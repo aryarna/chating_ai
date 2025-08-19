@@ -1,0 +1,22 @@
+{
+  "name": "emotional-chat-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+  "build": "vite build",
+  "start": "node server.js",
+  "dev": "yarn build && node server.js"
+},
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "dotenv": "^17.2.1",
+    "express": "^4.19.2",
+    "openai": "^4.57.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.3"
+  }
+}
